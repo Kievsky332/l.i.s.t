@@ -6,7 +6,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/l.i.s.t', // <--- ДОБАВИТЬ ЭТУ СТРОКУ
+  base: '/', // <--- ДОБАВИТЬ ЭТУ СТРОКУ
   plugins: [
     vue(),
     vueDevTools(),
