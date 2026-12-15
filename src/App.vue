@@ -79,7 +79,7 @@ function post(){
   </header>
   <div>
     <h1>Добавить человека</h1>
-    <textarea  v-model="people" placeholder="Введите список ФИО" ></textarea><br><button @click="post">Добавить</button>
+    <textarea  v-model="people" placeholder="Введите список ФИО через enter" ></textarea><br><button @click="post">Добавить</button>
   </div>
   <div class="inlineflex">
     <div class="category">
