@@ -1,38 +1,86 @@
-# l.I.S.T
+# l.i.s.t
 
-This template should help get you started developing with Vue 3 in Vite.
+Live Interactive Staff Table — Живая интерактивная таблица участников/команды.
 
-## Recommended IDE Setup
+![Static Badge](https://img.shields.io/badge/Kievsky332-l.i.s.t-pink)
+![GitHub top language](https://img.shields.io/github/languages/top/Kievsky332/l.i.s.t)
+![GitHub](https://img.shields.io/github/license/Kievsky332/l.i.s.t)
+![GitHub Repo stars](https://img.shields.io/github/stars/Kievsky332/l.i.s.t)
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+---
 
-## Recommended Browser Setup
+## Описание проекта
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+Веб-приложение для ведения и отображения списка пользователей. Проект построен как современное одностраничное приложение (SPA) на базе Vue 3 и сборщика Vite, что обеспечивает высокую скорость работы интерфейса и удобную модульную структуру.
 
-## Customize configuration
+---
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## Стек технологий
 
-## Project Setup
+- **Vue 3** — реактивный фреймворк для построения пользовательского интерфейса
+- **Vite** — быстрый инструмент сборки и локальной разработки
+- **JavaScript (ES6+)** — клиентская логика приложения
+- **HTML5 & CSS3** — разметка и стилизация компонентов
 
-```sh
-npm install
+---
+
+## Установка и настройка
+
+Для локального запуска проекта потребуется установленный **Node.js**.
+
+1. Склонируйте репозиторий:
+   ```bash
+   git clone https://github.com/Kievsky332/l.i.s.t.git
+   ```
+2. Перейдите в директорию проекта:
+   ```bash
+   cd l.i.s.t
+   ```
+3. Установите зависимости:
+   ```bash
+   npm install
+   ```
+4. Запустите сервер для разработки с горячей перезагрузкой:
+   ```bash
+   npm run dev
+   ```
+5. Для сборки продакшн-версии выполните:
+   ```bash
+   npm run build
+   ```
+
+---
+
+## Структура проекта
+
+```text
+l.i.s.t/
+├── public/          # Статические файлы и ресурсы
+├── src/             # Исходный код приложения (компоненты Vue, логика, стили)
+├── index.html       # Главный HTML-шаблон страницы
+├── jsconfig.json    # Конфигурация путей и окружения JS
+├── package.json     # Зависимости и скрипты сборки
+└── vite.config.js   # Настройки сборщика Vite
 ```
 
-### Compile and Hot-Reload for Development
+---
 
-```sh
-npm run dev
-```
+## Ссылки
 
-### Compile and Minify for Production
+- **Демо-версия (Live):** [list.sorav.ru](https://list.sorav.ru)
+- **Исходный код:** [https://github.com/Kievsky332/l.i.s.t/](https://github.com/Kievsky332/l.i.s.t/)
 
-```sh
-npm run build
-```
+---
+
+## Поддержка и обратная связь
+
+Если у вас есть идеи или вы нашли ошибку, создайте [Issue](https://github.com/Kievsky332/l.i.s.t/issues/new) в этом репозитории или свяжитесь со мной:
+
+- **Telegram:** [@imyrj](https://t.me/imyrj)
+- **Email:** admin@sorav.ru
+
+---
+
+<p align="center">
+  <sub>© 2026 kievsky332.<br> Сделано с любовью</sub>
+</p>
