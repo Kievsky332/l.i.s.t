@@ -67,6 +67,18 @@ function post(){
   });
 }
 
+function alllate(){
+  late.value.push(...notentered.value.splice(0));
+  late.value.push(...entered.value.splice(0));
+}
+function allarived(){
+  entered.value.push(...notentered.value.splice(0));
+  entered.value.push(...late.value.splice(0));
+}
+function allnotarived(){
+  notentered.value.push(...entered.value.splice(0));
+  notentered.value.push(...late.value.splice(0));
+}
 
 
 </script>
@@ -76,10 +88,16 @@ function post(){
   <header>
     <button @click="toggleTheme">Switch theme ({{ isDark ? 'Dark' : 'Light' }})</button>
     <button @click="sorted">Отсортировать</button>
+
   </header>
   <div>
     <h1>Добавить человека</h1>
     <textarea  v-model="people" placeholder="Введите список ФИО через enter" ></textarea><br><button @click="post">Добавить</button>
+  </div>
+  <div>
+    <button @click="allarived">Отмеить, что все пришли</button>
+    <button @click="allnotarived">Отмеить, что все не пришли</button>
+    <button @click="alllate">Отмеить, что все опаздали</button>
   </div>
   <div class="inlineflex">
     <div class="category">
