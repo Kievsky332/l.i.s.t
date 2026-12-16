@@ -95,9 +95,9 @@ function allnotarived(){
     <textarea  v-model="people" placeholder="Введите список ФИО через enter" ></textarea><br><button @click="post">Добавить</button>
   </div>
   <div>
-    <button @click="allarived">Отмеить, что все пришли</button>
-    <button @click="allnotarived">Отмеить, что все не пришли</button>
-    <button @click="alllate">Отмеить, что все опаздали</button>
+    <button @click="allarived">Отметить, что все пришли</button>
+    <button @click="allnotarived">Отметить, что все не пришли</button>
+    <button @click="alllate">Отметить, что все опаздали</button>
   </div>
   <div class="inlineflex">
     <div class="category">
