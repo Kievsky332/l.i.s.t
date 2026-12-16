@@ -97,7 +97,7 @@ function allnotarived(){
   <div>
     <button @click="allarived">Отметить, что все пришли</button>
     <button @click="allnotarived">Отметить, что все не пришли</button>
-    <button @click="alllate">Отметить, что все опаздали</button>
+    <button @click="alllate">Отметить, что все опоздали</button>
   </div>
   <div class="inlineflex">
     <div class="category">
@@ -119,7 +119,7 @@ function allnotarived(){
           <p v-show="entered.length === 0">Нету</p>
           <template v-for="(mess, index) in entered" :key="index">
               <li >{{ mess}}</li>
-              <button v-on:click=" notentered.push(...entered.splice(index, 1)) ">непришел</button>
+              <button v-on:click=" notentered.push(...entered.splice(index, 1)) ">не пришел</button>
               <button v-on:click=" late.push(...entered.splice(index, 1)) ">Опоздал</button>
               <button v-on:click="entered.splice(index, 1)">Удалить</button>
           </template>
