@@ -153,7 +153,7 @@ function allnotarived(){
 :root{
   --bg: #101922;
   --white: white;
-  --button: #53eafd;
+  --button: #1E3250;
   --black: black;
 }
 body,html,#app,textarea{
@@ -167,18 +167,29 @@ textarea{
   
   padding: 12px 16px;      /* Внутренние отступы, чтобы текст не лип к краям */
   box-sizing: border-box;  /* Чтобы padding не раздувал ширину больше 800px */
-  
+  border: 2px dashed --white;
   resize: vertical;  
+  background-color: #1E2530;
+  border-radius: 12px;
 }
 button{
   background-color: var(--button);
   border: none;
   padding: 5px;
-  border-radius: 8px;
+  border-radius: 5px;
+  margin: 4px 3px;
+  color:white;
 }
 :root[data-theme="light"] {
-  --bg: white;
+  --bg: #F8FAFC;
   --white: black;
+  --button: #18d9e7;
+  button{
+    color: black;
+  }
+  textarea{
+    background-color: white;
+  }
 }
 header{
   position: sticky;
